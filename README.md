@@ -81,7 +81,8 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 **## Output**
 
-![Uploading image.png…]()
+<img width="1600" height="874" alt="image" src="https://github.com/user-attachments/assets/cf274e22-6d00-40a5-b3d9-b86939d95862" />
+
 
 ## Result
 
